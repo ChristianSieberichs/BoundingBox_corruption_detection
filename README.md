@@ -2,14 +2,13 @@
 
 This GitHub contains the code of the paper "Training-Free Identification of Annotation Corruptions in Object Detection Datasets".
 
-With this project we are providing a lightweight, training-free method for identifying annotation errors in object detection datasets. Instead of relying on model training, the approach projects data into a CLIP-based feature space and assigns a consistency-based score to each bounding box.
+With this project we provide a lightweight, training-free method for the identification of corruptions in object detection datasets. Instead of relying on model training, the approach projects data into a CLIP-based feature space and assigns a consistency-based score to each bounding box.
 Building on the SimiFeat framework—originally designed for classification and presented in "[Detecting Corruptesd Labels Without Training a Model to Predict](https://arxiv.org/abs/2110.06283)"—we adapt the method for object detection and evaluate it under realistic noise settings (~5%) as well as on real-world datasets such as a cleaned version of the [VOC2012](https://www.edge-ai-vision.com/2022/08/how-we-cleaned-up-pascal-and-improved-map-by-13/)(https://drive.google.com/file/d/1PB_c_rJSp0VynzJRfcqn5ap7cuZOAz-j/view) and [KITTI's](https://www.cvlibs.net/datasets/kitti/eval_object.php?obj_benchmark=2d). The method achieves high recall on label-level corruption and enables fast, scalable dataset auditing without the need for retraining or model fine-tuning.
 
 Due to their size, the datasets VOC2012 and KITTI are not provided in this GitHub, but our validation of both can be found [here](https://drive.google.com/drive/folders/15MyMmQz-57SOFgb3E6Fv0T0VfuHoTEaZ?usp=drive_link). For a testcase we provide an example subset containing all images and annotations for the cat and dog classes from VOC2012.
 
-## Quickstart - Installation Instructions
-
 ## Repository Structure
+```
 BoundingBox_corruption_detection/
 ├── Datasets/                 # contains datasets in subfolders, the format of the dataset as to be alignd with the dataloader.py
 ├── log/                      # logs the program execution for error identification
@@ -22,6 +21,7 @@ BoundingBox_corruption_detection/
 ├── validatqaion_main.py      # main program for validating the corruption detection (not started automatically after main)
 ├── requirements.txt
 └── README.md
+```
 
 ## Program execution
 This GitHub contains an example dataset intended for the first time use of the software. This dataset can be found in the folder "Datasets/VOC2012_testset_CatsDogs" in which all "images" and "label" from the cleaned VOC2012 (no corruptions) are provided which contain a cat or a dog. The entire program is preset to execure this dataset using 5% symmetric label noise.
