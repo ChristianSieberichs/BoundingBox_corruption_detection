@@ -9,22 +9,21 @@ save_settings:
   'recreate_noise': True
 
 setting:
-  'dataset_name': "VOC2012_testset_CatsDogs"               # kitti, VOC2012, controlled_VOC2012_loader, reduced_kitti, controlled_removed_VOC2012_loader, VOC2012_testset_CatsDogs - for test purposes use 'VOC2012_testset_CatsDogs'
-  'feature_extractor': "CLIP"                              # some feature extractors might need additional hyperparameter, if so they are defined seperatly with the feature extractor
-  'metric': "cosine"                                       # metric for the kNN in the featurespace
+  'dataset_name': "VOC2012_testset_CatsDogs"               # kitti, VOC2012, controlled_VOC2012_loader, reduced_kitti, controlled_removed_VOC2012_loader, VOC2012_testset_CatsDogs - see dataloader.py
+  'feature_extractor': "CLIP"                              # feature extractor used for transformation into feature space - see feature_extractor.py
+  'metric': "cosine"                                       # metric for the kNN in the featurespace - see metric.py
   'max_neighbors': 200                                     # maximum amount of neighboring data points for which the score is calculated
   'knn': 10
   'loadifpossible': False
 
   'add_label_noise': True
-  'label_noise_type': "symmetric"                          # symmetric, asymmetric, instancenet
+  'label_noise_type': "symmetric"                          # symmetric, asymmetric, instancenet - see noise.py
   'label_noise_rate': 0.05
 
   'add_pos_noise': False
   'pos_noise_rate': 0.05
   'pos_noise_strenght': 0.05
 
-  'min_similarity': 0                                      # potential variable for later use for independence of data
   'rand_seed': -42                                         # setting of a random seed - seed is set if it is larger than 0
 
   'remove_overlap': False                                  # overlapping bounding box label are not used for nearest neighbor

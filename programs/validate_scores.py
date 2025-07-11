@@ -114,10 +114,10 @@ def manuel_validation(save_settings, setting, path_setting, dataloader):
                 summarydict['highlighted'][label]['mislabel']+=1
             elif ending==1:        # false BB-location - 1
                 summarydict['highlighted'][label]['badly located']+=1
-            elif ending==2:        # correct - 2                                             # remove or be consistent
-                summarydict['highlighted'][label]['truncated or coverd']+=1
-            elif ending==3:        # poor data - 3
+            elif ending==2:        # correct - 2
                 summarydict['highlighted'][label]['correct']+=1
+            elif ending==3:        # truncated or coverd - 3
+                summarydict['highlighted'][label]['truncated or coverd']+=1
             elif ending==4:        # other - 4
                 summarydict['highlighted'][label]['other']+=1
             manualdict['validation'].append(ending)
@@ -179,7 +179,6 @@ def load_highlights(save_settings, setting, path_setting):
 
 
 def object_feature(event, save_path, label, summarydict, manualdict):
-
     # Check which key was pressed
     if event.key in ['0']:          # false label - 0
         examin=0

@@ -100,7 +100,7 @@ def print_validation(path_setting, summarydict):
         not_detected_corrupted_counter = 0
         falsly_detected_counter = 0
 
-        for data_point in summarydict:
+        for data_point in summarydict:      # revisit for the combination of label and position noise
             # noisy label, if not given, true label
             if summarydict[data_point]["noisy label"] == int(label): #or (summarydict[data_point]["noisy label"]==-1 and summarydict[data_point]["true label"] == label):
                 noisy_counter+=1

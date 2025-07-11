@@ -2,7 +2,7 @@
 Evaluation of potential mislabel
 - load config-file
 - test if neccessary data (label, potential corruptions) exist
-- start manual or automatic validataion (automatic only when artificial noise was applied)
+- start manual or automatic validation (automatic only when artificial noise was applied)
 """
 
 import yaml
