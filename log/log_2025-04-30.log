@@ -1,0 +1,147 @@
+
+
+========================================================
+Logging of main
+started at 2025-04-30 13:08:46
+========================================================
+2025-04-30 13:08:46,563 - root - INFO: Parameters:
+dataset_name: controlled_VOC2012_loader
+feature_extractor: CLIP
+metric: cosine
+max_neighbors: 200
+knn: 10
+loadifpossible: False
+add_label_noise: True
+label_noise_type: symmetric
+label_noise_rate: 0.05
+add_pos_noise: False
+pos_noise_rate: 
+pos_noise_strenght: 0.05
+min_similarity: 0
+device: cuda
+
+load dataloader
+load feature extractor
+
+
+========================================================
+Logging of extracted data - transform feature - concat data
+started at 2025-04-30 13:08:49
+========================================================
+
+
+========================================================
+Logging of main
+started at 2025-04-30 13:09:49
+========================================================
+2025-04-30 13:09:49,026 - root - INFO: Parameters:
+dataset_name: controlled_VOC2012_loader
+feature_extractor: CLIP
+metric: cosine
+max_neighbors: 200
+knn: 10
+loadifpossible: False
+add_label_noise: True
+label_noise_type: symmetric
+label_noise_rate: 0.05
+add_pos_noise: False
+pos_noise_rate: 
+pos_noise_strenght: 0.05
+min_similarity: 0
+device: cuda
+
+load dataloader
+load feature extractor
+
+
+========================================================
+Logging of extracted data - transform feature - concat data
+started at 2025-04-30 13:09:52
+========================================================
+
+
+========================================================
+Logging of main
+started at 2025-04-30 13:17:03
+========================================================
+2025-04-30 13:17:03,056 - root - INFO: Parameters:
+dataset_name: controlled_VOC2012_loader
+feature_extractor: CLIP
+metric: cosine
+max_neighbors: 200
+knn: 10
+loadifpossible: False
+add_label_noise: True
+label_noise_type: symmetric
+label_noise_rate: 0.05
+add_pos_noise: False
+pos_noise_rate: 
+pos_noise_strenght: 0.05
+min_similarity: 0
+device: cuda
+
+load dataloader
+load feature extractor
+
+
+========================================================
+Logging of extracted data - transform feature - concat data
+started at 2025-04-30 13:17:06
+========================================================
+
+
+========================================================
+Logging of main
+started at 2025-04-30 13:18:35
+========================================================
+2025-04-30 13:18:35,836 - root - INFO: Parameters:
+dataset_name: controlled_VOC2012_loader
+feature_extractor: CLIP
+metric: cosine
+max_neighbors: 200
+knn: 10
+loadifpossible: False
+add_label_noise: True
+label_noise_type: symmetric
+label_noise_rate: 0.05
+add_pos_noise: False
+pos_noise_rate: 
+pos_noise_strenght: 0.05
+min_similarity: 0
+device: cuda
+
+load dataloader
+load feature extractor
+
+
+========================================================
+Logging of extracted data - transform feature - concat data
+started at 2025-04-30 13:18:39
+========================================================
+
+
+========================================================
+Logging of concatonate data
+started at 2025-04-30 13:26:36
+========================================================
+application of symmetric noise
+
+
+========================================================
+Logging of calculate scores
+started at 2025-04-30 13:26:37
+========================================================
+
+
+========================================================
+Logging of apply scores for highlighting potential errors
+started at 2025-04-30 13:27:26
+========================================================
+
+load dataloader
+
+load dataloader
+
+load dataloader
+
+load dataloader

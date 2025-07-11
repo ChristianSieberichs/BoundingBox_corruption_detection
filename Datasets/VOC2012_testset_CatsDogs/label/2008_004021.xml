@@ -1,0 +1,26 @@
+<annotation>
+  <folder>train</folder>
+  <filename>2008_004021.jpg</filename>
+  <path>train/2008_004021.jpg</path>
+  <source>
+    <database>Unknown</database>
+  </source>
+  <size>
+    <width>375</width>
+    <height>500</height>
+    <depth>3</depth>
+  </size>
+  <segmented>0</segmented>
+  <object>
+    <name>dog</name>
+    <pose>Unspecified</pose>
+    <truncated>0</truncated>
+    <difficult>0</difficult>
+    <bndbox>
+      <xmin>94</xmin>
+      <ymin>62</ymin>
+      <xmax>313</xmax>
+      <ymax>482</ymax>
+    </bndbox>
+  </object>
+</annotation>

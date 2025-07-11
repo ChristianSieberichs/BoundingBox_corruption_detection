@@ -1,0 +1,48 @@
+# Config data
+
+save_settings:
+  'save_boundingboxes': False
+  'save_extractedfeature': False
+  'save_concatonatedfeature': True
+  'save_scores': False
+
+  'recreate_noise': True
+
+setting:
+  'dataset_name': "VOC2012_testset_CatsDogs"               # kitti, VOC2012, controlled_VOC2012_loader, reduced_kitti, controlled_removed_VOC2012_loader, VOC2012_testset_CatsDogs - for test purposes use 'VOC2012_testset_CatsDogs'
+  'feature_extractor': "CLIP"                              # some feature extractors might need additional hyperparameter, if so they are defined seperatly with the feature extractor
+  'metric': "cosine"                                       # metric for the kNN in the featurespace
+  'max_neighbors': 200                                     # maximum amount of neighboring data points for which the score is calculated
+  'knn': 10
+  'loadifpossible': False
+
+  'add_label_noise': True
+  'label_noise_type': "symmetric"                          # symmetric, asymmetric, instancenet
+  'label_noise_rate': 0.05
+
+  'add_pos_noise': False
+  'pos_noise_rate': 0.05
+  'pos_noise_strenght': 0.05
+
+  'min_similarity': 0                                      # potential variable for later use for independence of data
+  'rand_seed': -42                                         # setting of a random seed - seed is set if it is larger than 0
+
+  'remove_overlap': False                                  # overlapping bounding box label are not used for nearest neighbor
+
+  'device': "cuda"
+
+
+# settings of pathes for saving and loading data. Do only change if you know what you are doing
+# all object specific data is stored by using: imagenumber_x0_y0_x1_y1
+path_setting:
+    'path_save_boundingboxes': "saves/boundingboxes/{dataset_name}_{pos_noise_rate}"
+    'path_save_extractedfeature': "saves/extractedfeature/{dataset_name}_{feature_extractor}_{pos_noise_rate}/"
+    'path_save_concatonatedfeature': "saves/concatonatedfeature/{dataset_name}_{feature_extractor}_{pos_noise_rate}/"
+    'path_save_scores': "saves/save_scores/{dataset_name}_{feature_extractor}_{metric}_{max_neighbors}/{label_noise_type}{label_noise_rate}_{pos_noise_rate}_"
+    'path_label': "saves/label/{dataset_name}_{feature_extractor}_{metric}_{max_neighbors}/{label_noise_type}{label_noise_rate}_{pos_noise_rate}_"
+    'path_noisy_label': "saves/label/{dataset_name}_{feature_extractor}_{metric}_{max_neighbors}/noisy_{label_noise_type}{label_noise_rate}_{pos_noise_rate}_"
+
+    'path_save_highlighteddata': "saves/highlighted/{dataset_name}_{feature_extractor}_{metric}_{max_neighbors}/{label_noise_type}{label_noise_rate}_{pos_noise_rate}_knn{knn}"
+
+    'path_load_predictions': "saves/additional/predictions/{dataset_name}_net.csv"
+    'path_save_validation': "saves/validation/{dataset_name}_{feature_extractor}_{metric}_{max_neighbors}_{label_noise_type}{label_noise_rate}_{pos_noise_rate}/"

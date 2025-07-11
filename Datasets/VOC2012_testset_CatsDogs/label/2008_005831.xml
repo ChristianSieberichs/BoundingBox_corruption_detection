@@ -1,0 +1,26 @@
+<annotation>
+  <folder>validation</folder>
+  <filename>true_2008_005831.jpg</filename>
+  <path>validation/true_2008_005831.jpg</path>
+  <source>
+    <database>Unknown</database>
+  </source>
+  <size>
+    <width>383</width>
+    <height>500</height>
+    <depth>3</depth>
+  </size>
+  <segmented>0</segmented>
+  <object>
+    <name>dog</name>
+    <pose>Unspecified</pose>
+    <truncated>0</truncated>
+    <difficult>0</difficult>
+    <bndbox>
+      <xmin>260</xmin>
+      <ymin>256</ymin>
+      <xmax>313</xmax>
+      <ymax>339</ymax>
+    </bndbox>
+  </object>
+</annotation>

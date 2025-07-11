@@ -1,0 +1,202 @@
+
+
+========================================================
+Logging of main
+started at 2025-04-22 10:07:30
+========================================================
+2025-04-22 10:07:30,243 - root - INFO: Parameters:
+dataset_name: kitti
+feature_extractor: CLIP
+metric: cosine
+max_neighbors: 200
+knn: 10
+loadifpossible: False
+add_noise: False
+noise_type: 
+noise_rate: 
+min_similarity: 0
+device: cuda
+
+load dataloader
+load feature extractor
+
+
+========================================================
+Logging of extracted data - transform feature - concat data
+started at 2025-04-22 10:07:33
+========================================================
+
+
+========================================================
+Logging of concatonate data
+started at 2025-04-22 10:16:45
+========================================================
+
+
+========================================================
+Logging of calculate scores
+started at 2025-04-22 10:16:45
+========================================================
+
+
+========================================================
+Logging of apply scores for highlighting potential errors
+started at 2025-04-22 10:17:53
+========================================================
+
+
+========================================================
+Logging of main
+started at 2025-04-22 10:22:30
+========================================================
+2025-04-22 10:22:30,456 - root - INFO: Parameters:
+dataset_name: kitti
+feature_extractor: CLIP
+metric: cosine
+max_neighbors: 200
+knn: 10
+loadifpossible: False
+add_noise: False
+noise_type: 
+noise_rate: 
+min_similarity: 0
+device: cuda
+
+load dataloader
+load feature extractor
+
+
+========================================================
+Logging of extracted data - transform feature - concat data
+started at 2025-04-22 10:22:33
+========================================================
+
+
+========================================================
+Logging of concatonate data
+started at 2025-04-22 10:31:39
+========================================================
+
+
+========================================================
+Logging of calculate scores
+started at 2025-04-22 10:31:39
+========================================================
+
+
+========================================================
+Logging of apply scores for highlighting potential errors
+started at 2025-04-22 10:33:30
+========================================================
+
+
+========================================================
+Logging of main
+started at 2025-04-22 10:37:35
+========================================================
+2025-04-22 10:37:35,496 - root - INFO: Parameters:
+dataset_name: kitti
+feature_extractor: CLIP
+metric: cosine
+max_neighbors: 200
+knn: 10
+loadifpossible: False
+add_noise: False
+noise_type: 
+noise_rate: 
+min_similarity: 0
+device: cuda
+
+load dataloader
+load feature extractor
+
+
+========================================================
+Logging of extracted data - transform feature - concat data
+started at 2025-04-22 10:37:38
+========================================================
+
+
+========================================================
+Logging of concatonate data
+started at 2025-04-22 10:46:29
+========================================================
+
+
+========================================================
+Logging of calculate scores
+started at 2025-04-22 10:46:29
+========================================================
+
+
+========================================================
+Logging of apply scores for highlighting potential errors
+started at 2025-04-22 10:48:18
+========================================================
+
+load dataloader
+
+load dataloader
+
+load dataloader
+
+load dataloader
+
+load dataloader
+
+load dataloader
+
+load dataloader
+
+load dataloader
+
+
+========================================================
+Logging of main
+started at 2025-04-22 12:04:04
+========================================================
+2025-04-22 12:04:04,317 - root - INFO: Parameters:
+dataset_name: reduced_kitti
+feature_extractor: CLIP
+metric: cosine
+max_neighbors: 200
+knn: 10
+loadifpossible: False
+add_noise: False
+noise_type: 
+noise_rate: 
+min_similarity: 0
+device: cuda
+
+load dataloader
+load feature extractor
+
+
+========================================================
+Logging of extracted data - transform feature - concat data
+started at 2025-04-22 12:04:07
+========================================================
+
+
+========================================================
+Logging of concatonate data
+started at 2025-04-22 12:11:08
+========================================================
+
+
+========================================================
+Logging of calculate scores
+started at 2025-04-22 12:11:09
+========================================================
+
+
+========================================================
+Logging of apply scores for highlighting potential errors
+started at 2025-04-22 12:11:49
+========================================================
+
+load dataloader
+
+load dataloader
+
+load dataloader
