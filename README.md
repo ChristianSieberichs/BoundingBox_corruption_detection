@@ -9,8 +9,8 @@ Due to their size, the datasets VOC2012 and KITTI are not provided in this GitHu
 
 ## ✅ Environment & Requirements
 
-This code was tested with Python 3.8.17.
-Newer Python versions will likely work, but some packages may have version-specific constraints.  
+This code was tested with Python 3.12.11.
+Other Python versions will likely work, but some packages may have version-specific constraints.  
 
 All required dependencies are listed in `requirements.txt`.
 
