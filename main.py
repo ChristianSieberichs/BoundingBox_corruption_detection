@@ -50,10 +50,10 @@ dataloader = load_dataloader(setting['dataset_name'])
 featureextractor = load_featureextractor(setting)
 
 # check if data has already been calculated and saved
-extract_data_exists = check_existance_extracted(path_setting)           # check if pos noise was applied in the last runs
-extract_feature_exists = check_existance_feature(path_setting)          # check if pos noise was applied in the last runs
-concatdata_exists = check_existance_concated(path_setting)              # check if pos noise was applied in the last runs
-scores_exists = check_existance_scores(path_setting)                    # check if pos noise was applied in the last runs
+extract_data_exists = check_existance_extracted(path_setting)
+extract_feature_exists = check_existance_feature(path_setting)
+concatdata_exists = check_existance_concated(path_setting)
+scores_exists = check_existance_scores(path_setting)
 setting_values(save_settings, setting, path_setting, dataloader)
 
 # ----------------

@@ -4,6 +4,8 @@ import torch
 import logging
 import random
 
+os.makedirs('log', exist_ok=True)
+
 def labeltonumber(path_list, path_setting, overlap_label):
     # Step 1: Extract label names
     label_names = [os.path.normpath(p).split(os.sep)[-2] for p in path_list]
