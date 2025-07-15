@@ -17,6 +17,7 @@ structure:
 """
 
 import yaml
+from tqdm import tqdm
 
 from utils.utils import labeltonumber, check_settings, setting_values
 from utils._logging import start_logging, log_without_format, exception_handler, log_settings
@@ -66,7 +67,7 @@ pos_noise_list = []
 overlap_label = []
 if not(concatdata_exists and setting['loadifpossible']):
     start_logging('extracted data - transform feature - concat data')
-    for imagecounter in range(len(dataloader)):
+    for imagecounter in tqdm(range(len(dataloader)), desc="extracting bounding boxes"):
         bbox_list, save_path_list, pos_noise_list, overlap_label = extract_data_main(save_settings, setting, path_setting, dataloader, featureextractor, imagecounter, extract_data_exists, pos_noise_list, overlap_label)
         feature_list = extract_feature_main(save_settings, setting, path_setting,featureextractor,bbox_list,extract_feature_exists, save_path_list)
         datapoint_list, path_list = extent_data(datapoint_list, feature_list,path_list, save_path_list)

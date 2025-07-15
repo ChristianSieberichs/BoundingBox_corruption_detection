@@ -9,8 +9,8 @@ Due to their size, the datasets VOC2012 and KITTI are not provided in this GitHu
 
 ## ✅ Environment & Requirements
 
-This code was tested with Python 3.10.9.  
-Newer Python versions will likely work, but some packages (e.g. `torch==2.0.1`) may have version-specific constraints.  
+This code was tested with Python 3.8.17.
+Newer Python versions will likely work, but some packages may have version-specific constraints.  
 
 All required dependencies are listed in `requirements.txt`.
 
@@ -27,6 +27,10 @@ source venv/bin/activate     # Linux/macOS
 # Install dependencies
 pip install --upgrade pip
 pip install -r requirements.txt
+
+# The script can be started using
+python main.py
+```
 
 ## Repository Structure
 ```
