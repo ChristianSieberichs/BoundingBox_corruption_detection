@@ -3,7 +3,8 @@
 This GitHub contains the code used in the paper "Analyzing Training-Free Corruption Detection for Object Detection Datasets".
 
 The project investigates the applicability of training-free, feature-space-based methods for identifying annotation inconsistencies in object detection datasets. Instead of training a model on potentially noisy data, the approach projects bounding boxes into a pretrained CLIP feature space and evaluates local label consistency.
-Building on the SimiFeat framework—originally designed for classification and presented in "[Detecting Corrupted Labels Without Training a Model to Predict](https://arxiv.org/abs/2110.06283)"— we adapt the method for object detection and evaluate it under realistic noise settings (label and position) as well as on real-world datasets such as a cleaned version of the [VOC2012](https://www.edge-ai-vision.com/2022/08/how-we-cleaned-up-pascal-and-improved-map-by-13/) (https://drive.google.com/file/d/1PB_c_rJSp0VynzJRfcqn5ap7cuZOAz-j/view) and [KITTI's](https://www.cvlibs.net/datasets/kitti/eval_object.php?obj_benchmark=2d).
+We evaluate the approach  under realistic noise settings (label and position) as well as on real-world datasets such as a cleaned version of the [VOC2012](https://www.edge-ai-vision.com/2022/08/how-we-cleaned-up-pascal-and-improved-map-by-13/) (https://drive.google.com/file/d/1PB_c_rJSp0VynzJRfcqn5ap7cuZOAz-j/view) and [KITTI's](https://www.cvlibs.net/datasets/kitti/eval_object.php?obj_benchmark=2d).
+The entire work can be found at [here](https://openaccess.thecvf.com/content/CVPR2026W/DataCV/html/Sieberichs_Analyzing_Training-Free_Corruption_Detection_for_Object_Detection_Datasets_CVPRW_2026_paper.html)
 
 ## ✅ Environment & Requirements
 
